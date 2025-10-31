@@ -1,6 +1,7 @@
 # GuideFlow - Adventure Tourism Platform
 
-A comprehensive web application for adventure tourism management, built with Angular. GuideFlow enables tour authors to create and manage tours, allows tourists to discover and purchase adventures, and provides tools for tour execution with GPS tracking and encounter management.
+A comprehensive web application for adventure tourism management, built with Angular. GuideFlow enables tour authors to create and manage tours, allows tourists to discover and purchase adventures, and provides tools for tour execution with tracking and encounter management.
+
 <img width="1898" height="796" alt="379076055-58ec93ba-2021-489e-ac77-f0f14289d626" src="https://github.com/user-attachments/assets/92e24414-2b9c-441e-9f90-bf84d4c5ef4c" />
 
 ## Features
