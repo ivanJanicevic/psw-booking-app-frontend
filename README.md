@@ -87,5 +87,5 @@ ng test
 <p>
 <img width="32.5%" height="909" alt="507948878-20fe7efb-82c2-4fc0-8891-3c945122bb73" src="https://github.com/user-attachments/assets/694a12dc-fdb5-4bd2-b215-2f2f21c4d44e" />
 <img width="34%" height="909" alt="507948728-1207a39c-2191-4369-91d6-c406222171e3" src="https://github.com/user-attachments/assets/a45df7eb-e16e-459e-9ec6-6d81a16b5bcf" />
-<img width="32.5%" height="909" alt="507952796-dbc69a26-c0e6-4f24-9fe7-5ffb95a61d1b" src="https://github.com/user-attachments/assets/df9785ef-290f-46be-ac9e-a95c7bc02cb4" />
+<img width="32%" height="909" alt="507952796-dbc69a26-c0e6-4f24-9fe7-5ffb95a61d1b" src="https://github.com/user-attachments/assets/df9785ef-290f-46be-ac9e-a95c7bc02cb4" />
 </p>
